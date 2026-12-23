@@ -1,7 +1,11 @@
+import PasswordVisibility from "./components/passwordVisibility";
+
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <main className="min-h-screen grid place-items-center bg-body-bg px-4 text-text-primary">
+      <PasswordVisibility />
+    </main>
+  );
+};
 
-export default App
+export default App;
