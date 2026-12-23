@@ -1,4 +1,4 @@
-import PasswordVisibility from "./components/passwordVisibility";
+import PasswordVisibility from "./components/PasswordVisibility";
 
 const App = () => {
   return (
